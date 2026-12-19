@@ -1,2 +1,3 @@
 body { background: #0d0221; color: #d1f7ff; font-family: Arial, sans-serif; text-align: center; max-width: 800px; margin: auto; }
 h1, h2 { color: #ff2a6d; text-shadow: 0 0 8px #ff2a6d; }
+nav a { color: #05d9e8; margin: 0 10px; text-decoration: none; }
